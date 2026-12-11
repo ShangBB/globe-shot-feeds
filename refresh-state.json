@@ -1,0 +1,167 @@
+{
+  "channels" : {
+    "UC0nXzlEZloZGqyzrYxWwnDA" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 6,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UC4chmtQ93NOnmfA1tIdX90Q" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 14,
+      "note" : "上传列表 404（频道没了或隐藏了）",
+      "outcome" : "unreachable"
+    },
+    "UC4kQy5CW1gvNtm09ilf6XBQ" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 8,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UC7goiCiuQAGcDCjsajq50wQ" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 1,
+      "note" : "上传列表 404（频道没了或隐藏了）",
+      "outcome" : "unreachable"
+    },
+    "UCA08YALQbEO1UrJkBcvYzPQ" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 3,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCAu_SrUI1IBv8wFgYSi6kVg" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 4,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCBDx32JFg9vk9VHtQppv5tg" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 25,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCDA7I-sBCvrcVHTd8cZqSYg" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 16,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCEGtTnZoEFhF8NVF6-yps2Q" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 4,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCEoWbLkE7SZ46OSxYzGv_FQ" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 4,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCFMhPK-QTBNIaI8yS5KdlmQ" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 1,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCLIfpAKG9uSJQ22UohNLHdA" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 27,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCOQmNYa1iIDcZl-z6duqCww" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 3,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCOYc_DmojcPy7o1O9_0BBUw" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 3,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCTm1SqjgSRJFbPxPNEWb_ig" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 1,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UC_RgXISXHXYaW0WLiGHRMPw" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 48,
+      "note" : "上传列表 404（频道没了或隐藏了）",
+      "outcome" : "unreachable"
+    },
+    "UCb3t1WM7PlQPyFhno5DFYwA" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 20,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCdr9cCd_WQPlLCAUjNaoACg" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 1,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCfFIv0FTqKR0vsIh94zZj2g" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 9,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UClSdxxEoPbpZHrujhfQcdow" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 9,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCluajRzYNpN5xTi3pygz_lA" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 4,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCmbFyPuGZ-mJpyPz9ybRzsA" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 3,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCmdUfmesqG0_GI6NmAwxlBA" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 40,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCo5FTRwoNL-R8eKrAFSUcQQ" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 3,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCpeY0Kqqr90NaC2PsbJpCmg" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 6,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCsOZ12wfyt4ihYOZyhyKUtQ" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 4,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    },
+    "UCu6usOxLQR8CckyPE7Ri-SQ" : {
+      "lastCheckedAt" : "2026-12-11T19:32:15Z",
+      "misses" : 3,
+      "note" : "窗口与兜底都没找到在播的流",
+      "outcome" : "offAir"
+    }
+  },
+  "generatedAt" : "2026-12-11T19:32:15Z"
+}
